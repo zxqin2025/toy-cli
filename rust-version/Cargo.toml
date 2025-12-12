@@ -1,0 +1,15 @@
+[package]
+name = "cli-rs"
+version = "0.1.0"
+edition = "2024"
+authors = ["zxqin"]
+description = "A funny cli program, which support auto-completion function"
+keywords = ["Cli", "auto-completion"]
+categories = ["command-line-utilities", "terminal", "cli"]
+license = "GPL"
+
+[dependencies]
+env_logger = "0.11.8"
+log = "0.4.28"
+termion = "4.0.5"
+

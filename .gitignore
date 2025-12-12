@@ -1,0 +1,23 @@
+#build file
+*.obj
+*.o
+#bin file
+*.bin
+*.out
+#backup file
+*~.bak
+#log file
+*.log
+# vscode config dir
+.vscode/
+# build dir
+build/
+# personal tmp dir
+zx
+# .clang-format
+.clangd/
+compile_commands.json
+# vim swp
+*.swp
+# rust target
+/rust/target
